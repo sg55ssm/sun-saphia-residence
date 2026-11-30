@@ -1,0 +1,803 @@
+[
+ {
+  "id": "ngoai-that-1-8",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "1 (8)",
+  "w": 5504,
+  "h": 3072,
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoYAA0APu1iqk4ppaQiMAgBMB2JQBYdhDaYu2saMQHWdPAA/siIw5IirS+1FuI6D/tYsllx1wREH//uWWY+MH5K18/iOwjzrWzxakZJ+CKN/a9taYXME0jPdpoMaoydCx51aIuz6GxNYAAA"
+ },
+ {
+  "id": "ngoai-that-1-1",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "1.1",
+  "w": 5504,
+  "h": 3072,
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQAwCdASoYAA0APu1iqk2ppaQiMAgBMB2JQBOgAb/eO3lT4NuunMAA/njAvVwiW2m2bpWbwP/EmnHInV+5aNdXZrt7EvslEOQ47dLbpkCxwQtjf5bV8IF9PI85M61NxFj8LloCuTRadpIUJHWGUTBLNw/+k+6BHp36SlqWNspUZapHmURIDQF6ppfKpqsq39+AAA=="
+ },
+ {
+  "id": "ngoai-that-2-2",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "2 (2)",
+  "w": 3584,
+  "h": 4800,
+  "blur": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAADQBQCdASoYACAAPu1ur1IppiQiqAgBMB2JbACdMxyAL7MA6M78P9um/vQOUy4jKhXLVR1utV5gAP7kIamZxECef0Gtxbm8QYvvy+cQ8m+GpaeRYnO3s8D/TBwUoyCNogIf08emCUsBBcBqSHNVzRZwinsxL6VMqs5e7UgOEcfqSMn4AvJM3h88ROFBhqiTMuqUetv9vwroeaw9FFZ/55tzWhrlQIMf5U+XgWLGo9A8Bpra52A9PQXXB7IbwTazJCB22Cf15VmOrM7cIa7AhQtgEcgyhVHK+Id3dKF7wHgAAA=="
+ },
+ {
+  "id": "ngoai-that-11-4k",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "11_4K",
+  "w": 3584,
+  "h": 4800,
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASoYACAAPu1wsFKppiSiqAgBMB2JYgCw7FbQhEI+ZuoMC//WpHSxIayZ5oQHFoAA/vnBdevEWDT/AcefBjpz4A1sDS5+kL3O2T68fqW5atKVSqB2L/XRo+VF2mC3E2ysF1nZQDqumHcVkyLRg4YOpPo7BL12mgxXct5gqRcCcfMyDyf8KHS9DAOXAeatVjfQBcqwmfJNr+FO+cYRlawrT62TwPPnbwxwAAA="
+ },
+ {
+  "id": "ngoai-that-12-4k",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "12_4K",
+  "w": 5504,
+  "h": 3072,
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBACdASoYAA0APu1kqU2ppaQiMAgBMB2JaACdLoBbgAiHsAZ5/7XntBnEQAD+qVZUHzdTWyW5uWRsdmoKnCLUlhSYSsAFaWdLgnNnaQYkbtnhstI52HD4couK0UX23OStyXuFI7BdzQPOZAjfFbVR7RErxcfrGWDdpunRuiDlv1vAkcq4IzgmAAA="
+ },
+ {
+  "id": "can-studio-001",
+  "cat": "interior",
+  "group": "Căn Studio",
+  "title": "001",
+  "w": 2126,
+  "h": 1829,
+  "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADQBACdASoYABUAPu1ur1IppiQiqAgBMB2JYwC2yBEbrEGFGd1//8GwcoTaPpydQAD9/GEP2gPZmLimO+KQt9egH9PXjuQe4d5gS1wPHoQumQK2kaD4uVsnej7W0G/if3ZY/Zt/vZG/ATv4I0BXs47BDY9oxvvoUCeUAM+Tc3pOnDKnz3siaj9r+Q7l528dKuSG0j382zj4PL/K9da0+p/GIAA="
+ },
+ {
+  "id": "can-studio-002",
+  "cat": "interior",
+  "group": "Căn Studio",
+  "title": "002",
+  "w": 2470,
+  "h": 1900,
+  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwBACdASoYABIAPu1orlCppaQnKAqpMB2JYgCdABEcIw58Oz1FzXNJF/IKd8AAAP1PmZDZKWtpglv1/5n1cnjOQI4mTQowkfPyw9uapTioEDA9AXzw25CrhiTYSYRH3bR+yn6+nkqXxDy4ApRFvJ9YBuxbHyB3QN7t7owAAAA="
+ },
+ {
+  "id": "can-studio-003",
+  "cat": "interior",
+  "group": "Căn Studio",
+  "title": "003",
+  "w": 2470,
+  "h": 2470,
+  "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABQBQCdASoYABgAPu1krE+ppSQiMBgIATAdiUAVgAIpIpo634s/KgMpPaDzfhhXLHMsqAAA/owsoQ/qgByRytKwejTWQK3kqAnB0SqmjhVdnJiESiPF0nNqcd7r68mZIJ2QMGNeWsLQNkp7q4F+gnTBl4V5gtv07RT1f5m22YPrSgFtfnyGW6/pjmqTpQZYyYUyLwdVjK8NCMzKm0oMAr0Peihnai+GA22MfxO2cUw5QPlgJW1ABdglmxgr7vMdwAA="
+ },
+ {
+  "id": "can-studio-004",
+  "cat": "interior",
+  "group": "Căn Studio",
+  "title": "004",
+  "w": 2470,
+  "h": 1900,
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JYwCdM47BC1sOCPAlj++aUTkbmKkupuJwAPx4UMSjIkqs/3bbp32Yyqy7kGve3fijKBt0RDlLfeEHkizY27UuFBncWPA72olOyR2NO+I7SCFFzyy0Du7VX6amXwMuJC0jLOze8MbbTfz8H4qx5C0UjUC5Dzqj0lcPsajvc4hOCqMaSF1MWx/86x3ok3Zojb7pYMY+1omETtYAAAA="
+ },
+ {
+  "id": "can-studio-005",
+  "cat": "interior",
+  "group": "Căn Studio",
+  "title": "005",
+  "w": 2470,
+  "h": 2470,
+  "blur": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAACQBQCdASoYABgAPu1wsFKppiSiqAgBMB2JZACdMoM2SBpfrwMab7cP384UNbhv9DCp9tw3AAD2uBNCnj8N6/uUvfu3ktpjoyPhb/ZQECpXjefEvpHmuZQNEiSm+vJI+AGkv0LQ4b1lEMRGRtn9WuGhLgcJNfC4c5ED2aUGsTUwBqF/oF5RUa4c3D0K9PWCqHZKP2U59ETOPrYr5bXhIaRvB7+WO6idYcGU8vAxI2peYRnivxaHx42WbpR6vK0D6jnLNnJiakQRr+8eAAA="
+ },
+ {
+  "id": "can-studio-006",
+  "cat": "interior",
+  "group": "Căn Studio",
+  "title": "006",
+  "w": 2470,
+  "h": 2470,
+  "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADwBQCdASoYABgAPu1mqk+ppSOiMBgIATAdiUAVgDGaC2kzNk3TtKD7t9JehFiSNZommxDQPWaMAAD+jOvpUyth9VyEpJ5CTJpN5BaI3r2z4Eot2e7ex5NKtjnw5/EDpSLSIQVQ9g0CE6jk72jIalCXzQziZ7pvbhLQIoH17J1cehJ9C+d/E89m2eYh7ise/AAmsXvoShcSYkVOu/g4QNrfUi2XALGu5a5QCjJ7A+W0+5YZj4zN2Tod8rS5jF2J/4OEOGSsgBChLjul7s/IAAAA"
+ },
+ {
+  "id": "can-studio-007",
+  "cat": "interior",
+  "group": "Căn Studio",
+  "title": "007",
+  "w": 2470,
+  "h": 3088,
+  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBQCdASoYAB4APu1krFAppSQisBgIATAdiWIAnTKAAbWw0L2WuCVnHZxqvUsyD23JqYLAAM34sWoUFu6fo1rFAwxsEAZ8guRocz2P9V88TItn+6QpBmcE0sMl5fupGpKmBv7UzdV54ACs1xDpsPkO61EQGaDaZtSoW9xn4i3MFsGM8z55XhIZaDK2cgjOc6GsYYz6snggD1Q9P2yMjVA+YIJBIZagJtXhz/uoFb5+5R7LbOzCcBSCgAA="
+ },
+ {
+  "id": "can-studio-008",
+  "cat": "interior",
+  "group": "Căn Studio",
+  "title": "008",
+  "w": 2470,
+  "h": 1900,
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwBACdASoYABIAPu1gqE4ppSOiMBgMATAdiWUAACWZuQCUNk+EzavxPYO/g4oAAP0c3wJsOIFz4NjExiEB+XLZ+r3acsaaL7h9T1et66xTO4EyJUHyIFWAC2Tz9aLhH0/GSDq0EnLgP0dwMr3J/AAA"
+ },
+ {
+  "id": "can-1-phong-ngu-1",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "1",
+  "w": 2000,
+  "h": 2500,
+  "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAACwBQCdASoYAB4APu1mqE2ppaOiMBgMATAdiWIAqS1AG+AEequdbGmqALOK1iY/cJIZ+MCuhcAA/qmOWzT+eGb+qrvX/UWTAeSLmoBSpDssKMg0kYB2puMWOtePx5kqBhVydG5FzDCeeSLtwUP7G9uv1vH7tN6S9R7T2kA1dI9gTbuxdJRrvP2pzibk8AUCJx/iBiQH//VjNZqSZjmt8nMxQcK1YBfebQ+m1nbwNqnkIbTCsAmv3QdBj2GlBNBLVMQCEpwuCxn07J+rjRXTcAAA"
+ },
+ {
+  "id": "can-1-phong-ngu-2",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "2",
+  "w": 2000,
+  "h": 2500,
+  "blur": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAABQBQCdASoYAB4APu1krE+ppSQiMBgIATAdiUAVhmX4jTMQ986et+dQj5k+csN6N1kvSgAA/c9QxXRZurk20iOW60JvxBNglyOExL3riZuhaM86RzbI+quPU3TrfVqrb9pEQrda/r3HowIzwJQ14Uq8vpqfLQuDoI5nVKPBZ7kphFxJukIU+aMVN8NVV1FvA+XiYYdUHIO+INI98ZMp61PzmuZ1686n3hbeprwR2groLw1o/dXN8NGVveUBSxcbaxByORIS8w1qPnR+J8luvtyMdidxluAAAAA="
+ },
+ {
+  "id": "can-1-phong-ngu-3",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "3",
+  "w": 2000,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBACdASoYABIAPu1usFIppiSiqAgBMB2JYwAAKRuD+Xmidxgm1oA8Chz6u0l0AP6yDU4VYUhD+7K6f6pqdnNwbzhjGiaxzrduWic9MWcQmWfj7uQAASOfOYfYUya3vRnjn3J+sg9snf2wWVFWTXF/C2a8JNYY3FNWLc8xZFbL79nA9Pps9K9NqVvg8zTZBm0G4QVGf8deadQzPOCOh5jwOKM+Xa6/5DTeAIPvWkN76AAA"
+ },
+ {
+  "id": "can-1-phong-ngu-4",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "4",
+  "w": 2000,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JQBYd5dUZDiCXQN3HPXcXlDkajlZ4QkcmtAAA/MsNKTzX7pf4saj0ulkyPxOQ6yXXJN6FQk/Z4ray97aX/06RmyNArjusuTehbQxh7qS28tIhBbJ3pLJoLc6Ex6mqdlYIiMJm7ufL11XfBxuQM7SHV/gQSTRiY4g7lP3mJWbmUDk+A7v9ie5S18u0oNsYUva9THwcGWGkikouXo80PwJQqmidJwAA"
+ },
+ {
+  "id": "can-1-phong-ngu-5",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "5",
+  "w": 2000,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAADQBQCdASoYABgAPu1orVCppaQiqAqpMB2JQBYj3G8xb+gKDws5ovwpO8N5ANDtIVSZNIndIXgAAM4wdXkScvT4xSZ14HN5+P1StHMUyuAg2O2Bxtm6Q1jfSnDaoyrDTPDKEtdQ+bH+b2/jhZxNaufJcnTwfh+C8Ggpgp90EFUpuX087HfZsNYQRJlReqVQM+9jyRXOJ3jnElOj8iNTBzBmO/K6adUidJ10iwwCYYzuOaZIjDYpSrIV0qfY5saqiFNL8bla2gAAAA=="
+ },
+ {
+  "id": "can-1-phong-ngu-6",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "6",
+  "w": 2000,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAADwBQCdASoYABgAPu1qrlCppaQiqAqpMB2JQBOmXHBTOiYQdgT+4Z8J734WNnoNunWIcyTEkpHaAAD2rVHmKnDnGZXfoNDqJEkOm/WF8GN8PrnJ4npfbwZSHXLrB/Fqcdwdc4s4afvszhCkTi1zdxPXARMtqqtZrNn1zsbRRPSl4ldpizuBN59Kl6uWxdpJQk/fvMLIC/suSNWfYv7j+Jchq0KMhZRWRiCfJ6yZ80z2uRRd4HLIGjLP02QEUp8O7AXovKuh2IpCTWEJAAA="
+ },
+ {
+  "id": "can-1-phong-ngu-7",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "7",
+  "w": 2000,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBQCdASoYABIAPu1qqlEppaOiqAqpMB2JYwCxDNJ/BbVW6AAJx+o/ncJjw7gtaqKPp1e78QAA/lvtKg1k4w5AN38BHar6ZJBnsi4R5g5Qk67+jCeSwxQNpJVk/LIQfRm1FMGwk/oKNvZuKpgzjbY9uT0+RMvwhZdlvaxHXKkZguGQ9mJMc0zSwAt2J+SAB6h3Vfjm7Z7acMf517moNuUau3mmfo3gJb212BkNWyleAAAA"
+ },
+ {
+  "id": "can-1-phong-ngu-8",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "8",
+  "w": 2000,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwBQCdASoYABIAPu1srlCppiQiqAqpMB2JQBOmWhy3oVqnA/Ww0MjR8I4buVpWXo6MTAIXYgAA/Gg1dRPJqWAt0vPFtt8E6PzpChyu16+NH89yCwknIduP08pf+lWO5ozEgM3gk60AMtcLBE57vaP/aJuhoSWX/iUiVojMSsvdpvI/eeSucgtDjjc8Eux3WpyS3JMJ5Eh9oIgZAK+lIVeaL3ZWEOctKRwAAA=="
+ },
+ {
+  "id": "can-1-phong-ngu-9",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "9",
+  "w": 1916,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAABwBQCdASoYABkAPu1wsFKppiSiqAgBMB2JZgCdMoABqh3ja1QZTtQ6yMve7tz+mITvm3AAAP61KNSNrU/J/GSOlzmw0gC9BtRRIxHWlcr3QobB25lVrQ0re3KxOqthVD4KDmN1j4m2Pfj1UM+vDOfvNrYeTSBWGytPHwKhr0/T9KDto1WxaVkqw9qlm7mIvVUVucKsZXmhxJsRMbTb6XBeKD0ZtXpMO02nIYa+V5nqi1U7M6JNzTrq3Smdj+NSN3800pHL1yAtjn+yvLQcI4mOeI4FfqUVwSyLRwAA"
+ },
+ {
+  "id": "can-1-phong-ngu-10",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "10",
+  "w": 2000,
+  "h": 2500,
+  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABwBQCdASoYAB4APu1qrVEppaQiqAqpMB2JQBOggQBAoGNoX4nfF2JoHU/fRJzgDhFQohAAAP7EYCXH+4IgIYcncb/sI5Fpw3sT34E4OqtLZxBJKpW0wdmggWv+7a1TWulgJIcBC8ojNRrkXzRHnXRd7GeuOxZyQlZ7KKY2I3mK+xckSwRIuP1ytSe8Adg6a2nFbd0tbxu8EekFhDywgL63xeFBc2eK+iYwlrx63okQOq6iQ6Cg+0mhWDdqR0AA"
+ },
+ {
+  "id": "can-1-phong-ngu-11",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "11",
+  "w": 2000,
+  "h": 2500,
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBQCdASoYAB4APu1iqU2ppaOiMBgMATAdiWIAsSVAAkdztB9TtmWRJqt9205bYg1jtQhAAOJBSkS1KxV7CQYmG6zPbXmnr+FbTuOLm5E5OzWHB1HAymN0laq5RX8wn0Uvh4ZcNIch9Sg67UhB26jEF3zxYVpRXNFfsLM2art4uy5CVIiPKCGkEf7i3Jv1H2A2p+imUCpO/lY5Id8GAAAA"
+ },
+ {
+  "id": "can-1-phong-ngu-12",
+  "cat": "interior",
+  "group": "Căn 1 phòng ngủ",
+  "title": "12",
+  "w": 2000,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JQBai9AAWgVaySSrkSzY7vrGrLcoNEiTAAP4fTYNzxhd/p1/c8fHYgApis4wn1Oli+vM0eYH9K2FrQKELLYYKzR+OpaK8mlB0Ayk0YZU2WWLT4K1Nkqxjc8aw3rsMBLJPWVW+aUYfXBsnOkWLOjPNM+akAA=="
+ },
+ {
+  "id": "can-2-phong-ngu-master-001",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "MASTER 001",
+  "w": 2000,
+  "h": 1818,
+  "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABwBQCdASoYABYAPu1wsFKppiSiqAgBMB2JQBWGarg1HEn4sjW/ooBVtGwEK3mq1+c6q1jgAP6aGwhh60G1MzKK9nvoopctOfeIZcbzRKcl8mQqZScZLNYh4ahsWa/ksg8ffkW7tns67bgAppzSf9KBW0EoGY0Hz3IXE84qfErCW1YOV/ys2Jp+xoUu2PFyHcJQ45mknlrVPAImk0+lK4c4d+YyNCboqpC2GN0vNnL51UD0s5ZH91AA"
+ },
+ {
+  "id": "can-2-phong-ngu-master-002",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "MASTER 002",
+  "w": 1888,
+  "h": 1750,
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBACdASoYABYAPu1ur1IppiQiqAgBMB2JQBadAeqxYZwucv5jZErs6hjXhPuAAPz7g1TrhwV11B1L4cK21UrRbOnvZ8m9LNXirJ1fDLH+HRxPsTp7cIg+jct78j2BmEG6K+aIZSyFBG0Jd0iGCdugSyuGk391o4UnvZ0uBgynvq0H4FGBecZAQaIFob41LOc1Jap24fk9q6bjc3vATRCkKT7SRzFkzYwZc38ufMLZ959bP6ivraJyZwAAAA=="
+ },
+ {
+  "id": "can-2-phong-ngu-master-003",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "MASTER 003",
+  "w": 1806,
+  "h": 1818,
+  "blur": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAACQBQCdASoYABgAPu1krE4ppaSiKA1RMB2JQBOmUA3hgO7bxGvkgOTBkJUfOg6zfTd373mOcAD+54mjpooUo/Cugdp+/wRLs5AfqHGSFI0S6wnxvC4wtFxW+6bSmPIpfqyDu8FRZDr/s5MfHCnPhTMS6pXJ5eM2OjpUcggNuGpDXWtu3njjGrCn6zsxLnjfj3xtYPSKweFB+22lJfEQn7hJdmjSK6mDHJH39ept+XEN+MazRizfzC3QnsZAFmADreSsVGHNCXgAAA=="
+ },
+ {
+  "id": "can-2-phong-ngu-pkhach-01",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "PKHACH 01",
+  "w": 1957,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBQCdASoYABMAPu1ur1IppiQiqAgBMB2JQBOmYAgxLPYfjFwACz0Z7k9BLpv4Ghp6wAD96w+/idIvFMT1IGzVTAKdl33KWTZ+dR5WruD3v7bznOLnmeWZ12xe2qiGFmEiMoz5OW7lHhURlaJ1aIvw0taYOYH+x5THwyft6n9bL0Gpa1WK55XS+id3AcoYKAXepRZSQ/f2/tq6L7WZ5oiVBKJzmgz57EfF7sr0BXU54AAA"
+ },
+ {
+  "id": "can-2-phong-ngu-pkhach-02",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "PKHACH 02",
+  "w": 1969,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoYABMAPu1ur1KppiQiqAgBMB2JQBWAAhlqGrfGgvBrHSr/8bHHaNzPtzgA/rYVWNXa6rMpCBj1fNBDAht2HrKtRAyHGi75HCjX+379nIFqOebLwcwV5HR26q9T/YniSBj/nb8nrNC6CmhAG/9knjZI9i31IYMkxYBAdZE7eYSSlQ/TA95BcyHU6QqCcZTOyZMlZU02JbW+2deTCUHxCI8sypqBzrfvNYjmrdJaUKTF5cpuB5pCq2n3wAAAAA=="
+ },
+ {
+  "id": "can-2-phong-ngu-pkhach-03",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "PKHACH 03",
+  "w": 1600,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAACwBQCdASoYAB4APu1sqlEppaOiqAqpMB2JZACdL3+C3515jzken8YMD3ypV5/1RGkoVCE3cAAA/u5HBbK+ZsM7CmTZ3FlZnMhjlf15KSe1hgukcn1+xT7so6ELB88ElK71qDZl7ZXQV0GzjBquoHLLe7TZKxb/iLHSu3e8K4PNRFRQpKmdA4awdgob+YNy2XJhi57K6iYhazv7HxA+qmM7xK30PqzrmP9JxqOPPwhZF8IxaLr/bJuJubt2UsNrp2DdusaF7wDPmDi0X5FoxyLpE3/zJElni2wUn5IAAAA="
+ },
+ {
+  "id": "can-2-phong-ngu-pkhach-04",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "PKHACH 04",
+  "w": 2000,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBQCdASoYABgAPu1qrVCppaQiqAqpMB2JYwC7MsdA0IaOUvRTO/2HOMtnd/XexRbsAADZ1l55QehC5cga3gUmJ/JK+Wt8+mjw/AnEehKYUaQqecmQrlCEPzHkm+Fyj08Df3nZpaknLPLjA7UKnsY3zGMVzivnYJO8/XHUvcdO3rupL6Donmm3/RYr3BwuXGJI7I9CbgGvEklFwnO0oJRPt5AAAA=="
+ },
+ {
+  "id": "can-2-phong-ngu-pngu-1-2",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "PNGU 1.2",
+  "w": 2000,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBQCdASoYABIAPu1sqlEppaOiqAqpMB2JQBYj8miEAlmVm5vwPVc7Tlfsxt6wgAEMAAD+aCV7Ipi3I99sNi2kRzzPC32NnhaOR+DYEJ2KSn86r97aTmYOMCHqzgSlfS2v5Zcfa8r1w6bwtzzltNcVxF/VifwH3cERKH3zdXXHRisyCXzbe5HmTVSUxCOQLbDjepGR9PZ6ECRYAAAAAA=="
+ },
+ {
+  "id": "can-2-phong-ngu-pngu-1-3",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "PNGU 1.3",
+  "w": 1856,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAwBQCdASoYABQAPu1qsFAppiUiqAqpMB2JYgCdMoABf63DcEbhVttP7Qy3xDo/+rnA6AD+Wg0FKhriPHe+mKHz5p06eN+f+e8cX/9Q9W6GNBxCFeiOMrok4MU5SCmr2E4eim9ngMXRZzHgJH00c8eHQG6F0mFN+MIh507LhwDWo/YRzhp9DywPj4mge1gvD6829Q/wvD9CnbcQt1Ys5EgFYb4tfkZullRFyHjMmHONvqw+NL0EQGZgVF56YAAA"
+ },
+ {
+  "id": "can-2-phong-ngu-pngu-1",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "PNGU 1",
+  "w": 2000,
+  "h": 1538,
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASoYABIAPu1qrFCppaQiqAqpMB2JQBOmXG/t6tgFAuY7nDSV9ztISYQtwcSY2AD9+1Nuo1cI3s2Ty9vjU+RTKTXddJnyliVjwM3KzFuQPPJqw4lTz2ZOtL16zJeDyCNQMp6y2psLwhULKxt5XlcHZSy9yyIdM6XN+zCrTrC+jWUE+WlmYFULQ3jUR+thew30CEooa2pxk/BLSPUJL7eoYwlgdJaYgu0vYAA="
+ },
+ {
+  "id": "can-2-phong-ngu-wc01",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "WC01",
+  "w": 1600,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACQBACdASoYAB4APu1kqU2ppaQiMAgBMB2JYwDA3B0aeWrK2n6xW6ryBwKsw8AA+Ro8Jovj9i50aYKTf/eKx1W72e0IPsvGFp4wmP6myd6TFLOdmXARFTn30x/s9H9hNO7L6yG8lPI78sAMLGDKTFaHRxPZidyOT12cgD8/gjbmgLxAQak6VfgDEVLNcviJkxh9EcC71qsZVKn1SZIQM6hoAAA="
+ },
+ {
+  "id": "can-2-phong-ngu-wc02",
+  "cat": "interior",
+  "group": "Căn 2 phòng ngủ",
+  "title": "WC02",
+  "w": 1600,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBQCdASoYAB4APu1sq1EppaOiqAqpMB2JZQCuHA33xfJJ85oxX7TtII9ervU8dy+UEhSAAM2EX7/Z2ipdo5aDvBDCZWaJSXkYwmkX6yd6SnVP1bFVDEWgzxeDY4NomIG4OhAYQZ5zNSx/aDWCvaq8Xo0c0kPqwrgEnCEX7ZqJiVxRL8lkP+kxtJx0YMKRFHBoRi3EIcRD2jAA"
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-hanh-lang-01",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "HÀNH LANG 01",
+  "w": 2324,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBQCdASoYABUAPu1sq1EppaOiqAqpMB2JYwC2yBGZsnotoiWsOXMzvRgNdJdCxQRQAPWRzD6fVZSjdJSadbREdYw093CPG9dBYgIxyBEH9IHetMaaCb6P3UVNZcEJn+UFWvkmtL5/WdtzMmHrbxKx7l/9UBp4C0EO3I0z+I+joOtnnfhU9ChPHg8+KcSqFSdG0OSebYnDdK+Q1MI+VPY9GJjZR7jb4ofukAAA"
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-hanh-lang-02",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "HÀNH LANG 02",
+  "w": 2600,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABQBQCdASoYABIAPu1urlKppiQiqAgBMB2JQBdgAiOkPZ+lL2PRjXof1G7naDiNfkA1MEAA/mHYwFRhy2Q99fmdGETsl0WgxqQFRaVvcxayF2OXlT/5MLQ3CYFw10l0uQ3BNacftLci76RW4m5yK/QkiwGiASuNN0evDIyaXo01mZ6lH1zH8qjeKIy0Y78SGLmEaAN0FXDSpwAcZZ467etnR6gkhAAA"
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-hanh-lang-03",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "HÀNH LANG 03",
+  "w": 2600,
+  "h": 1955,
+  "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoYABIAPu1ur1IppiQiqAgBMB2JQBdgAbmEEoU99eBZUyhbi3Bw+AD9+5Zl1qTr+DKI38VPtX9hNcB1IH+5kHB0jQjdwqMz9CNK3NWfGYHe3RSjo2RvctFIqU3Oy1SrSi+ZUlCGwKDOlL5ySP49ZrKp6Vcm3e3mdC+QZROjPAvCn0naUZSMPnXWaNRvDj5hHgLuBw7y0U4Xge4AAAA="
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-sanh-01",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "SẢNH 01",
+  "w": 2600,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABQBQCdASoYABIAPu1sq1EppaOiqAqpMB2JQBOkHdAx7KgrrCJuCl12TM5ZB7rKxpreI/AA+oqT9T94cBZPOWKXqrcqajJnz84RpHfDRAdwP8n+ePeU3k0SWVg/ZUhIWjjP8klBYYTBOpV6vRuAt4BK3O3edc1ksrkWfChTPCAwj7lsxxFtqeZJ67CsOFSDoK9D7qhPXz0uQcHnt4pFr7YKk/gTzF9SrrcMmT2t3T/S+9Nl87jGQFAA"
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-sanh-02",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "SẢNH 02",
+  "w": 2600,
+  "h": 2439,
+  "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAACwBQCdASoYABYAPu1qqFAppaOiqA1RMB2JYgCdMuN8e8AA9PLQ6Mlg9ddbsSS4SyfX4q/E0gAA/tCcbZAo2At7X3fXhjsa5lGftL71l3r5CaRUIY9sAWVKm+BFPcb3YQgrN25nVNIzisj1SqsVzrMYUXODHttHxTLnNBkARNfYWPDjNjF+BPXkzxyMPPtsNDSTmQWY9MPvQY/MnwGmUCW+VONRaZxqts3eH+gjZZ0sz/e/5AuKpj9LclEWy4JWfMUnNJszxpG2aBKcsj6YAAAA"
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-sanh-03",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "SẢNH 03",
+  "w": 2443,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBACdASoYABQAPu1urlIppiQiqAgBMB2JZACsMy/BBoWaMAd0cyieBGa/J3dAAP7dmAy78c5KTsVCQgYZN1anDMmReMAkzSwnQXGxcbUAg5VtZO9dD8PVZW+eKn/Yf0bsti/xNavHkgR8uZwzNFfOHlgzjEy544x3hjNaITgEgFIjZrzkSm1psK5JspDTCefTBXDLjSMWNuyKgBwVtPvb6o82qdIjhkPkulAma44N9w1NcAA="
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-sanh-04",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "SẢNH 04",
+  "w": 2556,
+  "h": 1901,
+  "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADwBACdASoYABIAPu1qrVCppaQiqAqpMB2JQBai7/AdBg7zTblhqLN9S/38zaZBykAA/oOGCskdWx7jXOd2y3kG15TXKhfLiqoYvKdu6KRqSq1TAcVzsE3cte6Qnxf29LRvLL27ufzMRJVjvr1FsZJTqDiT6MjfBNPRVWmVOzmkO4hoT1YeJjfbvlk4BDAEAEn5Yd9D+H55u9UhQTvQ4GlJg2xLX6bg7732f6FbPinRUuRui4AAAA=="
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-thang-may-01",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "THANG MÁY 01",
+  "w": 2600,
+  "h": 1964,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACwBACdASoYABIAPu1srFEppaQiqAqpMB2JQBfnAiOzKOmf+njXo883OFZcl2cAAPt0KtDqVBOjQPBsqsFiKS5U848dpOf8qVGs3jwjpLpc1zVtMHZ8oUwfMwD61q8+IufBXv69Cxk5Bm8NiPPaaBMQdihnbBvTvlWyW3Ygl8V4w4lWiSkwAA=="
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-thang-may-02",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "THANG MÁY 02",
+  "w": 2544,
+  "h": 2600,
+  "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBACdASoYABkAPu1mq08ppaOiKA1RMB2JYgC7AAm9FPCgk2XYBzdtQaJ/sRIAAP5/bFlwz9EBY4SMfe6+uK2i5QdXSJBiZLSYdV9hnTW83uWJ06rSaS2MrCpEVJpwcxuHwjYcSXRxSWiP4gbKzs8t79YunmA4NxlC1RTbd3xQuOjniCh+lehvjdKyNXuH9WEbpwTO/aC1L5ohK52d/PMVNxuiRBFaN7IQAAAA"
+ },
+ {
+  "id": "sanh-hanh-lang-thang-may-thang-may-03",
+  "cat": "lobby",
+  "group": "Sảnh, hành lang, thang máy",
+  "title": "THANG MÁY 03",
+  "w": 2600,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoYABIAPu1gq1AppKOisBgIATAdiUATpmhYAk2/i4LBn1jlTYYgAPmhCOai+gofMlBBidMdT49cKJJunH2qPan1+LUIPdunqIBIRrytdv/+G6LULATfoO/6lMQ7/6JQt0mGBGAhq6/Xxg170BWPa5ooKY8FOPC1BDpyImV13IK2HsI50jNOZgAA"
+ },
+ {
+  "id": "tam-nhin-tu-can-ho-tang-5-phong-khach-view-bien-binh-minh",
+  "cat": "view",
+  "group": "Tầm nhìn từ căn hộ",
+  "title": "Tang 5_Phong khach view bien_binh minh",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABwBACdASoYAA0APu1iqk2ppaQiMAgBMB2JYgCdMoADg65VaCQN/fDYEWVeQAD84xGvVDrHmmOmu6jzHQQGPqlPQpeXXDeV3Srpmgl/TpsBEMo6IJjUz7nPxSq8ZH5zNzyDhV1iWzVMQ6oMvf1OMuH40ovlwuiscTiEMPzbKuV6p+iL3kWirywZBor08LYDMf1JbXTlRUlP/k7YNAXVi+qgAK1LleVKeIaAAA=="
+ },
+ {
+  "id": "tam-nhin-tu-can-ho-tang-10-ban-cong-view-bien-binh-minh-001-op1",
+  "cat": "view",
+  "group": "Tầm nhìn từ căn hộ",
+  "title": "Tang 10_Ban cong view bien_binh minh 001_op1",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JaACdMoR4GBpSmqJ/+P/nQOsSIAD9+5s3BMJalxcNDY8q4i+Iun6SiCzJm5D8aUHMDKnYDL2DXa3oXKVkWHTxDQkk2RoHv8oyaAdrymzzF8zu0vsmLBp9k5DGPQfRP30XDDYTNzuhapUO166jrSRNGmTR9RXAAAA="
+ },
+ {
+  "id": "tam-nhin-tu-can-ho-tang-15-pn-stu-view-san-bay-city-bien",
+  "cat": "view",
+  "group": "Tầm nhìn từ căn hộ",
+  "title": "Tang 15_PN STU view san bay_City_bien",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdMoGv/gGBi02NmbX52rQAyqPs8iMoReXBrEsQ0+EAN5EmJr+mxwOVGdZrhH9RTFc8JU8Jc05ffus4qKpRCJrWbSTDmlb0MZ2TctmWC1GMnT8ueeroAHNNZX7eEPQzNh4ADydMv95zYcGSV+B2122AAA=="
+ },
+ {
+  "id": "tam-nhin-tu-can-ho-tang-20-view-ngu-hanh-son-song-coco-002-op1",
+  "cat": "view",
+  "group": "Tầm nhìn từ căn hộ",
+  "title": "Tang 20_view Ngu Hanh Son_song coco_002_op1",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAA0APu1kqU2ppaOiMAgBMB2JQBahGxBOs+0B459nFXQgAAD+zsXpGPPmycVRLVzlP20wl8Odd0RTYXurJ30XxfFEQcf9N5u+dRgavjwyDcMHejSGIrC9CcfOhMzD3IBxebbxoXI6W8/T3nuxb7/QSWiI9AocXTRfsvB1xgAAAA=="
+ },
+ {
+  "id": "tam-nhin-tu-can-ho-tang-25-view-pn-song-sunneva",
+  "cat": "view",
+  "group": "Tầm nhìn từ căn hộ",
+  "title": "Tang 25_view PN_song_Sunneva",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JZAC7AdwA3DjgGdcybteC3tIAAPFF7B8Jbf6GspTzBdD1XjI/LDq53uZ+d4iH5WLnSmjlqsVFgOtKRZuI4iM5CnYjFQglm3/ZseLFYoOBRQM1TUrd6T4fs5gpSa7komFKT4YzlZqR2bj6RL2ZPcsr53wPwd1gb76I228KNDIQYAAA"
+ },
+ {
+  "id": "gym-003-gym-001",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "003_GYM 001",
+  "w": 3000,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoYAAwAPu1iqU2ppaOiMAgBMB2JZgCdMoADgPE1nCVrflSF0AAA/OItjgxgZypWGAzPpam2qJDT9XLfb0bRESYWYRTZuaoEnpCzw1yrSNLJ/W9f88///RZQCpdy04mO12+y4U6z8xLOEn3nCLnVIj+ifRDoBLrBOY1bRAijeKAAAA=="
+ },
+ {
+  "id": "gym-003-gym-002",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "003_GYM 002",
+  "w": 2000,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAABwBQCdASoYABIAPu1urlIppiQiqAgBMB2JQBahJsAwwbALwaPT7R8SYhgdD83AbZ1vDmwAAPKkJe6mCX7BaxMPxr9pOAb2wn58SO76nAeKiq0XVsgdXz4WYShwcbQ2oM6AXXX1n8fL9oaA9YlxUviqXFDY6TlT+MbeZmFYETteO66YuBfVSElWzB/qTn1gTETl9SGpNyUkUTSpp8AKDnmwEANHQPRlu2egGYWVpjFi8qz9KK3IAR72ihlERA67Ry3oz2NwAAA="
+ },
+ {
+  "id": "gym-003-gym-003",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "003_GYM 003",
+  "w": 2000,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAABwBQCdASoYABIAPu1sq1EppaOiqAqpMB2JYgCdMoR/U8KU6mywdNHpMHXJadRZtRbXpXQAAP55BavuKwBF4a1VT1z3qCMc8Wr6WvSsj2U68JOochvHU43TerXBmA7t8xvbQeJMus/H23c+PXq+5HPhbyD7TksScV8FMXFBRwoZsSYzuRDBCNt64yFs7OrOYdonNzL6VNKeBExum2ZMA6RzRoOWimOqzaFHFoDTkJQuE/s/8X5uYu6pD97HV6Y2yo5yuogYhGdWxKGbmnhwYAigAAA="
+ },
+ {
+  "id": "gym-003-gym-004",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "003_GYM 004",
+  "w": 1371,
+  "h": 1765,
+  "blur": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAACwBQCdASoYAB8APu1kq0+ppSOiMBgIATAdiWQAnS/AlYqVnv3kS2J/uRbMAvFncKVZZRStqQAA/vDMsgQB6GjzIEJ3xma5SMCccK/Gjxi3vYUAJfGjV5nZf8T1/AtXzCDoIIci19qynwFY1vnFdisGh1oalOfD8WM8UCSUuihsvFpPBd+KdLzp9zCByrh2jQEVB2rn5uOefl5jxdgqWZ36ER4RQbCBSR+iGp6EertWLdCXQA7MLYbTIXRzj5/kNDsV+KZy/NGCX4Jr2UW+uTKtpP6aACkQNmkiTo+BER+xfS6YadzlUaIIb0MAiU9et0jPRAGp5OcY5yoGs3SOMK6xW5fAAAAA"
+ },
+ {
+  "id": "gym-003-gym-005",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "003_GYM 005",
+  "w": 2000,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADwBACdASoYABIAPu1qrFCppaQiqAqpMB2JYgC7MyHOABFUhuCuANooPQythjVpUYAA/trGhb2Pb+zdsAMjMC33xfTddF6SAKalPxd6TR7j4oLA3rpSUPdmR6VXFE1mPOWzmHLFONV+QPnje2lH8G2cM3K1+8Tn2h3ZHyFW0W/b6acmAs7ij5Y5G62yubv+a2KbeOYNexBFEv2I5vHWHRLssFzwpgAA"
+ },
+ {
+  "id": "gym-gym-yoga-1",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "GYM&YOGA 1",
+  "w": 2000,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoYABIAPu1ur1IppiQiqAgBMB2JQBOgAhLJWFfgtwb9BSBY7ju1vbnOAAD+zQs0KJOKN8fRs83cDrvzeWH6jsecavwMzx6ArwC0+wf1Ew8JmKR4vevjaMfhovVPAkrGYWaK1mn+VxIC8xH9s3GfuVgpTkABi/3VEc3w/2ML/KnCKfMldA/nuIz0izMz5CMAy7VYtB368xsGgSxr8XGyR91gAAA="
+ },
+ {
+  "id": "gym-gym-yoga-2",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "GYM&YOGA 2",
+  "w": 2000,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwBACdASoYABIAPu1qrFEppaQiqAqpMB2JQBOmXBX/wCuzT1l5ZPAsBuCX5lFAAP7O2RpP/PO14hZJe5O0BVCIMOJW55UtjFLUrpzdw6VKEHi6zF4d0xD3YBwxeyt8g+AiBVwL4Cg2QxjHeF7clWHVykmK4IkBPX+X9FuxOz4GzgrX6xSyC1vR5Uuq//OUpXXc7PdIaV3bL3M3Sqz0BzF4hgOh6/VXmoAAAA=="
+ },
+ {
+  "id": "gym-gym-yoga-3",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "GYM&YOGA 3",
+  "w": 2000,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASoYABIAPu1orVCppaQiqAqpMB2JQBBcuiAFPl0+nnk/FQhL21QYBXgA/rp7cPXIMwDpln7OOkx/WmXV0cQVYUj9ZCShsEqi5LTTB5d7TfE2RqqgD6suJdTXfcrI7P6tEpW6LRTFInbvug3Pf/kdiASsdrZD+nKRtUgpLDC05S8BpiqgUWFLrnZIWMfNiaOuFC2MwYK4AAA="
+ },
+ {
+  "id": "gym-gym-yoga-4",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "GYM&YOGA 4",
+  "w": 2000,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBACdASoYABIAPu1kq06ppaQiKA1RMB2JQBYj20g1TO3akmwEDjTppyuDP+K3IAD+fl5HJwGM4MqJqViRxTr0/WJdHsIAwzOhK6mINjmj1zph8aiae+7BKixwHpeG6IEc4BWdgQ4YdasiYjbaQtsMC0RWuMpqoY+XC9U7fD6RCc8s4cwWniAIE4X2jD/DF2UxCaZ8u5+2o2LRFbqWc6AA"
+ },
+ {
+  "id": "gym-gym-yoga-5",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "GYM&YOGA 5",
+  "w": 2000,
+  "h": 2400,
+  "blur": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAQBgCdASoYAB0APu1sq1EppaOiqAqpMB2JYgCdMoCpAsNAr6YH+Rd/3mqHjU5Eus21dnQ33e+XsQAA/qM/KyOUJrcUg02/ZMocNQWC7LEhveW6PErVTMf7NItFxj3mnvx6gdH7n69q9qWxjSdfed+O5cqkqQsKR50oJcDZmU1efrzy13dFwN4k69xwSqffCtiBnaopZAOji6KDLvAeB1qf4WbHWb/X2HpOslIOER+9DQlvduev0i6dAPkHhQAZ4bCFLAlmtnQmP8zhDU21mZAoWrhfCXw8CWObLAvGPJfZzGNEzNH0mzfgsMIcN5gEzXvzbWRoUrwAAA=="
+ },
+ {
+  "id": "gym-gym-yoga-6",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "GYM&YOGA 6",
+  "w": 2000,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADQBACdASoYABgAPu1srlIppaQiqAgBMB2JQBOmUI62AbayObeXS3j+W4kz2wwAAAD+zYJHTE21i2STxbxKl3rpzUFwWz1K90/EqwhgkKVedBOtZjwGZTBV0Sl5vlTqUax/SdKdkBYKgX1vIclXjkto3fNGI9OlS0UjcNQB3HoSxGgcajCGmiZ68SQMJ3qXdde1jxRoVWCrYdPaFd/b7tkJIb9JXkBlwykEL5wcEcLSQ9IZnO0jZqnpXCtoHziQTlKSAAAA"
+ },
+ {
+  "id": "gym-gym-yoga-7",
+  "cat": "amenity",
+  "group": "Gym",
+  "title": "GYM&YOGA 7",
+  "w": 2000,
+  "h": 1800,
+  "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABwBQCdASoYABYAPu1wsFIppiSiqAgBMB2JYgCsL68A6gXIq30V3vH1EFwtxTcmACPQ9GVEAP6D6+3aRP4Y5EATirg0xqFnrVWirSy19jOPZl8kTNRFIJNMCQ2cDUBw8NrTjf9Nua7qawhH2YdRdTv4qlMrBP9Xgv4izCMxBbnEL2NR2Al2mXT+JRABkMWLP/tAmE6CiKX5DsKdH+Ye1/z72UQDdcZcQvaLUy03Hs50ZhhRggAAAA=="
+ },
+ {
+  "id": "kid-club-kid-1-cshading-lightmix-copy",
+  "cat": "amenity",
+  "group": "Kid club",
+  "title": "kid 1_CShading_LightMix copy",
+  "w": 2200,
+  "h": 1692,
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoYABIAPu1qrlCppaQnKAqpMB2JQBdmUI4AAiqiz4qM6HW03gAA/UIwrWUT4yPni4W5VJCLAK2TupebnJmmIc8d92m9VKaQHuNi2aBxD4tY4HURNl1RVYLYjEwhjRSNookicAPD6O4OYPWqgYPvTpszCkHVcF0d4wed8mWPH8vQ4AAA"
+ },
+ {
+  "id": "kid-club-kid-2-cshading-lightmix-copy",
+  "cat": "amenity",
+  "group": "Kid club",
+  "title": "kid 2 _CShading_LightMix copy",
+  "w": 2300,
+  "h": 2300,
+  "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAACQBQCdASoYABgAPu1ur1KppiQiqAgBMB2JZACdMoAlwQxVo4LwWWndEFweuvjiuOktyZ/sAAD98FQNGRpWAbWqGT9e7tJgketwH79n4uz4DE9Sxq50CKVHr9mSw0mTg0/Uxv5jIaMSz2ZPXWfIKhpljowdNOAoQeu0/FJYS8oYtCzGm2I0LomqgBA0puddPZdUm/rTwcoRJyyp9txspEdPxGmx81hEDRCvAXJ88wL8zp/LmMxoe7rH6MWmb4aRHpyfvxCQz20xCU2oqp0wQAAA"
+ },
+ {
+  "id": "kid-club-kid-3-cshading-lightmix-copy",
+  "cat": "amenity",
+  "group": "Kid club",
+  "title": "kid 3_CShading_LightMix copy",
+  "w": 2500,
+  "h": 1923,
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBQCdASoYABIAPu1orlCppaQiqAqpMB2JQBadAiFLPPL5UOv4gSyegQVsIlVaz0YAAP6CmlGwzZTHtoP0MhyPw83LwPdOks+Q1+vOMWHDpL7pYQtGvBKlBQdkrQFNkqjj/j0DxZM0FIjUBL454iar/Y+LNacebTIaD+Pa/ZLneTp0B5AAAA=="
+ },
+ {
+  "id": "kid-club-kid-4-cshading-lightmix-copy",
+  "cat": "amenity",
+  "group": "Kid club",
+  "title": "KID 4_CShading_LightMix copy",
+  "w": 2400,
+  "h": 2400,
+  "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACwBACdASoYABgAPu1ur1KppiQiqAgBMB2JYgCxH2QA2+MHWc2lDWW8o5aivSAAAPXEs6VZti0AIyI2zqqDyDCG64xzbfrqVon/YOE83JiegH8ahczuiI9QozXgzlqnsJ8XT80fJUKJ//idCzuaapffvginQ91nCNkHB+8eMQHbA4P2P3vSiaRRDUgEW7s7oE/IzcBDhRsxQOw2P5wXH7bqblekBBMqA9eMWtjn0XcOicR+RlF2j1MoQQlD3axbAAA="
+ },
+ {
+  "id": "kid-club-kid-5-cshading-lightmix-copy",
+  "cat": "amenity",
+  "group": "Kid club",
+  "title": "kid 5_CShading_LightMix copy",
+  "w": 2500,
+  "h": 1923,
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBQCdASoYABIAPu1qrVCppaQiqAqpMB2JaACsL68rogcvxh6W4K3uBliQTjnLM6XwEDAAAP3uczFhIFuPDCrY/lzuFQ173uMnalwb6FnEUpUe+7W7gxUfetzxNOt206qUPI/44Z1JQ9uIcFCEF1UTrEqTo/wD+v9bcMwFpXJABnU5bgUiBszfm1abMq1TBtUhQ6DjMntuaRHOMa5vhzTsh8BD06ZCAOJowAcgAAA="
+ },
+ {
+  "id": "kid-club-kid-6-cshading-lightmix-copy",
+  "cat": "amenity",
+  "group": "Kid club",
+  "title": "kid 6_CShading_LightMix copy",
+  "w": 2400,
+  "h": 2400,
+  "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACwBQCdASoYABgAPu1mq08ppaOiKA1RMB2JaACdMoSCmA0fM+zsQoYkXEaaNzoauTrrUxSDNAAA3/aFI0b+dBnAVapUxkqwjWJpM7NNzdj1KzQaHyLHT0r0oxtLki1Pw7yCEEA/4JlQvekSsdrPCFwcqxEsByv1ULjRejq45JQSxgyq1Tk18OeTeVtIW2zoBmgTPB+Ze/HwyCYZo5HYO6TCkRCyJRRETUYto/pGowPMH0/lNt4pQRGfYv/h28OLxtrPAAAA"
+ },
+ {
+  "id": "kid-club-kid-7-2-cshading-lightmix-copy",
+  "cat": "amenity",
+  "group": "Kid club",
+  "title": "KID 7 2_CShading_LightMix copy",
+  "w": 2000,
+  "h": 2500,
+  "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABwBQCdASoYAB4APu1kq0+ppSOiMBgIATAdiWIAsR8hhNQv0ZyUVd7Td1OUu38gwz0SoojAAP5VQfw3N4qD626ar38WGPzlIpmdRQJX1ARCwRJDe8OKwLgR2LqCnH7lQO0y+0Jb11fdNNIhn7PsBd/CYJ9xGCRzdfFBhQvGtR+1rbfpaESAqKMmHdErna8VZhe9SZNcElistFwHXvBMQwUpPF2Qn4um9h0AvvCv9/0TPTssNNB0zYyaGlCTLMoAAAA="
+ },
+ {
+  "id": "be-boi-locker-001-pool-001",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "001_POOL 001",
+  "w": 2500,
+  "h": 1875,
+  "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBQCdASoYABIAPu1oqU+ppaOiKA1RMB2JZgCxHzQ2WBFopD6qB/LZNErlYB1HQAznnGcAAP676j6yLJdchLhle3HIukgO/MzlZiz6bRgJfQ3EE0Pbu+VwmXaM7ljzaKpASwG9c0zcVqk5M2Q3NfI0XKBG7xzrQuFb5mdxNO836ThQdBXO4UZ9F8vVBw7WNlejAU4BPoLTEQpiEIhVYtwiT7zEAA=="
+ },
+ {
+  "id": "be-boi-locker-001-pool-002",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "001_POOL 002",
+  "w": 2500,
+  "h": 1875,
+  "blur": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAwBQCdASoYABIAPu1qrVCppaQiqAqpMB2JYgC7AA6/GNxtW9m4CPpzzEpJb4QXXoFQUAD+ByXZyZDusq1Y/dcEHhpeLfMyJtjaZfzTNqUoPRucZiNXDXIkq6hscBdp4uoskpe/ywUC4gYsO0L+lZQGXwAQuqIZ1lMJ9eO6hxFEuQuSorvowHpj1PBys51QTgvcZ4i3wag5bJ8xW3I86QL1CYKPPBUMxzP+t7hFOL3PGXBhIIxiVyWisP7VSFtngYjZeG3EKAAAAA=="
+ },
+ {
+  "id": "be-boi-locker-001-pool-003",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "001_POOL 003",
+  "w": 2500,
+  "h": 1875,
+  "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAAAwBQCdASoYABIAPu1qrlCppaQiqAqpMB2JQBdmarg1KQJmPU5MMUMQi6qNfkm5vUZZMAD+zXYLtmIcTVz5nOQdJOL2xYFS32zIXRx4o0Gd9GKOluzya1Cx0u5SsjQRXSRRwU6eXruvWu64IYqr2QyYGiDBRTpQUqukaPzsjCs+ooMDEGLkkZ28bt6WV2TQi3fkd28c3OQNcK+JGwsbHeQoztswiueDgbR69+obAB9PjeNH7YfOBwAA"
+ },
+ {
+  "id": "be-boi-locker-001-pool-004",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "001_POOL 004",
+  "w": 2500,
+  "h": 1875,
+  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBQCdASoYABIAPu1sq1EppiOiqAqpMB2JQBbZAexqgcf5wVfvddCzXMxBT7xDH6t4AP7ZWDdDmeyLbPtgK/1orQNi42sbzYrwpmphZcAOLBoWVf0/d6Ew+XMf9wiLhGGtzsj6Y4tT0jhsWkMJ2NS9N2EgshYxFKvd23oLr8dGOzBW557S6mYowdf+OD46SkohAAAA"
+ },
+ {
+  "id": "be-boi-locker-001-pool-005",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "001_POOL 005",
+  "w": 2500,
+  "h": 1875,
+  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwBACdASoYABIAPu1cqE2ppKOiN/VYATAdiUAToAHo8cJriaC7frbgHM/zjJZ1AEAA/s2COIgw2+zbqDth1IMsbw9KNH5299a4HAQzp40yFhhE6oWoM19xvzs+w8T2y4qIIAEkfokl6iWgB8GIv2tvbd9/byD70xScAwD4WIGkXnKQs6yay9C6dQP1MqaVOhVvTAAA"
+ },
+ {
+  "id": "be-boi-locker-001-pool-006",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "001_POOL 006",
+  "w": 2500,
+  "h": 1875,
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBQCdASoYABIAPu1kq06ppaOiKA1RMB2JYgC7M5NEIAywhewd2hk0Q3Yk1m0shilGjdfdAAD+wFOcPQ3fxgyWryWCllYq9j2ktz+9yE0Nqy+4BSpehyHAfX60I2ke1kWhIgchNE8s0YiZ1THJDr8sacZk5FA9cBYJJEpY/28+IuK6YZONKiY/Uf3y6sunHrQ9jpELQAAAAA=="
+ },
+ {
+  "id": "be-boi-locker-001-pool-007",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "001_POOL 007",
+  "w": 2500,
+  "h": 1875,
+  "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBQCdASoYABIAPu1qrVEppaQiqAqpMB2JZACdMoSA2BKpNCnSgG/juqc/iHrWJoFvTAwygAD+o3At1gT1SU965SV9JEdoe9y4AxxdUa0ke7KqowIy95LQ9g943RbPQA73G5K79pZ1mOc1hLbikCJy8lG27HS4iFidBA0334SVCtOecGGvGhUl9KU3la4UhQEOL7bue6cdSkUqUX7q1NykD3yG6f+nhHB8Im9b+5k7J0431Dr2nQnsfy4snnbPqpgAAA=="
+ },
+ {
+  "id": "be-boi-locker-saphia-pool-locker-copy",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "Saphia_Pool_Locker copy",
+  "w": 1800,
+  "h": 2500,
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBQCdASoYACEAPu1orlAppaQipWzJMB2JYwDLLAtOXiefwe28iuVVzG0smaloxvkZjQWR0gAA/svHp+gypptJoXcXDIvGE0k6PViWs8IxLhIkc3ChmK/tMKD6FUMAzyvW7/q0H+ANVdFCjjL38GmfWOF1DTKyFUWTdjNdmU4NTjD2XGyklehJEpnAAA=="
+ },
+ {
+  "id": "be-boi-locker-saphia-pool-wc-1-copy",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "Saphia_Pool_WC_1 copy",
+  "w": 2200,
+  "h": 2500,
+  "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBQCdASoYABsAPu1kqU2ppaQiMAgBMB2JYwCnFB5viobmWOZbTZXMqBmYpZy7QRHx6AD+0Cw4kW22UkbCYWaZki6zSmdlaA11Lm73X0q9XmNZjxQcdOsVWEeWsbqBUQqO6Yfgi1vr41+wSxGG4Wn2WnB0avPUU3kVBneTsbSIcUKrUjeOMMg9aR8HXuneS35V3gMKHQtRBFZD4VX8qvUyUFvgAA=="
+ },
+ {
+  "id": "be-boi-locker-saphia-pool-wc-2-copy",
+  "cat": "amenity",
+  "group": "Bể bơi & locker",
+  "title": "Saphia_Pool_WC_2 copy",
+  "w": 1800,
+  "h": 2500,
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBQCdASoYACEAPulgpU2pJaMiMBqtUSAdCWMAw2emgi9vaORHcBWxLrFQclcqGkdabf7Q3fAA/sAKamQkjk+T/OLi1f/ChmDTb64uyur87GRLORx8iQ86ptCbsDYPH/bZSDZYZMxaNrCxcgJLnt5NQMwDx/Pk8ibrboUXGjnP1CS6oMsnMlVfESJmdpQ0tk7zLCgqvsBefy0Px/ESmAAA"
+ },
+ {
+  "id": "yoga-004-yoga-001",
+  "cat": "amenity",
+  "group": "Yoga",
+  "title": "004_YOGA 001",
+  "w": 3000,
+  "h": 1942,
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JZACdMoMjbDwMwKkXbwHTz2V78AD7xN269EtaU6bno30OEG6mkeHz+BEKyCVMk61hRVQME2afBEvVqKR7d6zQ7wUl3hf+KOamHpAQ6PfIRAjjB7f3vzUrGUh0mxmxMfOGHJ3j2iyAJIAA"
+ },
+ {
+  "id": "yoga-004-yoga-002",
+  "cat": "amenity",
+  "group": "Yoga",
+  "title": "004_YOGA 002",
+  "w": 2250,
+  "h": 1500,
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JYgCdMoMlyX9AzNwEaQFjiILSlEgAAP6FX2xh7W3vXdaJXgX76XhFkpcPRpJAOsaBtcIjmeaiB6jDnAj1ggPMPpCKPHOa/ngvpYgm9FEbfKrUs69ZTPMjNG8umU2ojyBjKVFfWSpTNl1B1CxUa5e5ViwAAA=="
+ },
+ {
+  "id": "yoga-004-yoga-003",
+  "cat": "amenity",
+  "group": "Yoga",
+  "title": "004_YOGA 003",
+  "w": 3000,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZACdMoR3ACm837+Gcf6dZ/cPjAD+FoI7EWzjNm9woKuCL6Y8YHmeafe3RFYaBiyvHZN/ljkOJQp1wa5wasX5g38wTUS7qgrWnSd0KgDOv28k05+3rrxg6+p9ZXIc5VA0xf+KKODRhhyO+cssJeX2koftOAgIYWQTDwAA"
+ },
+ {
+  "id": "yoga-004-yoga-004",
+  "cat": "amenity",
+  "group": "Yoga",
+  "title": "004_YOGA 004",
+  "w": 3000,
+  "h": 2000,
+  "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdMoMjbCK50p5thk4AAP6fukmZBj+wstqRqD+fnxgU1VK+8mpNTNifijc5cKVOJAb0Xh014oSjmgObt0ZbEQiYUNUsjWm3Rh3btObs+GgzGMZuKnBtDO7g3h0453JUcQ1v/gAHVt9CKCaufee5QK5nfmzvBMWNL9NHAAA="
+ },
+ {
+  "id": "ngoai-that-tt-01",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "TT_01",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JaACdEf/gQGbMbzLiJTlQ42sQAP7VEyDx8RRNYaPBWv2FccMZcfGfNOmPo74hkNLGSgpyxpizHTi2WrHjIytChO9zOk5++WrWr9IGGRntGxBMWGRuNCPfHYZ4nBGtALN2ah3LVoiYpCAQAAA="
+ },
+ {
+  "id": "ngoai-that-tt-02",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "TT_02",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdEf/gPd8UxMg5Iw7wBsgAAP7e2oIrYJUelJRnUECWDo1AcMpImpXqB0K8PSjQOQc07LCvPdYMx+ELvgwfqw/9jjhlaLK+KcBOLgNo3sZW0Dkc7Nk1/PDh2auuetomhpuorn0pmhHAAAA="
+ },
+ {
+  "id": "ngoai-that-tt-03",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "TT_03",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JagCdACLtRUEGMLvgH7aH/RQAAP6x53iw9Hu9yP+aLEl1Htxt/VvtdgT9Vv7BUpH9I1lgcnCriKZ4tccG6Irxf1o9TAFi34R4CkaSsGgaOPkt9hIeatr9JRBWA2QstdkbDg3CWdCh8s4Y4BEZn9lZBfQNUdxgAAA="
+ },
+ {
+  "id": "ngoai-that-tt-04-b",
+  "cat": "exterior",
+  "group": "Ngoại thất",
+  "title": "TT_04_b",
+  "w": 7500,
+  "h": 4219,
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdL1AB0b9W9tIedA2PyIAAy0cCVmXoUdiP4BqOQh2sBU1Ykv/MYEjLJyegeGKTFb1lxiZZyOcX2e0LBdK1NfButKZSjJCtJ1Kn/iqFPENBKda2uqzEM/xlkAbGfmuxfFgBVu18ktcAAAA="
+ }
+]
