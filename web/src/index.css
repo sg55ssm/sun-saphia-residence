@@ -231,7 +231,16 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .loader p { margin: 0; color: var(--mist); font-size: 14px; }
 .loader .brand-gem { width: 34px; height: 40px; animation: pulse 1.6s ease-in-out infinite; }
 .loader-bar { width: 180px; height: 2px; background: var(--line); }
-.loader-bar i { display: block; height: 100%; background: var(--ember); transition: width .3s; }
+.loader-bar { overflow: hidden; }
+.loader-bar i { display: block; width: 40%; height: 100%; background: var(--ember); animation: slide 1.2s ease-in-out infinite; }
+@keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+
+/* ---------- no-WebGL fallback ---------- */
+.nowebgl { display: grid; place-items: end start; }
+.nowebgl > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.nowebgl > section { position: relative; margin: 32px; max-width: 440px; padding: 26px; border-radius: 20px; background: var(--glass); border: 1px solid var(--line); }
+.nowebgl h1 { margin: 0 0 10px; font: 300 40px/1.05 var(--serif); }
+.nowebgl p { margin: 0 0 18px; color: var(--mist); }
 @keyframes pulse { 50% { transform: scale(.88); opacity: .7; } }
 
 /* ---------- interiors strip in unit panel ---------- */

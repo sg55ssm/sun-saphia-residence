@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { useFrame, useThree } from '@react-three/fiber';
 import { useTexture, Stars } from '@react-three/drei';
@@ -126,12 +126,18 @@ export const SITE = {
   xMax: (IMG_H - SV) / S,
 };
 
-// Preload so switching away from the photo mode doesn't suspend (React would hide the whole scene).
-useTexture.preload('/assets/site/ground-4k.webp');
+/** Call on intent (hovering the time control) so the 2 MB ground image isn't fetched by every visitor. */
+export const preloadSimulatedGround = () => useTexture.preload('/assets/site/ground-4k.webp');
 
 export function SiteGround() {
   const photo = useStore((s) => s.time === 'photo');
-  return photo ? null : <SiteGroundMesh />;
+  if (photo) return null;
+  // own Suspense: while the image loads only the ground is missing, not the whole scene
+  return (
+    <Suspense fallback={null}>
+      <SiteGroundMesh />
+    </Suspense>
+  );
 }
 
 function SiteGroundMesh() {
@@ -220,7 +226,7 @@ export function PhotoBackdrop() {
       gl.initTexture(t); // upload now so the swap doesn't stall a frame
       return t;
     };
-    const useSky = (t: THREE.Texture) => {
+    const applySky = (t: THREE.Texture) => {
       if (!alive) return t.dispose();
       const old = current;
       current = t;
@@ -235,11 +241,11 @@ export function PhotoBackdrop() {
       env = prep(t);
       scene.environment = env;
       markShadowsDirty();
-      useSky(env);
+      applySky(env);
       // then sharper ground/sky at 4K (8K's GPU upload cost a ~300 ms hitch; the 360° viewer
       // still loads 8K on zoom)
       loadTexture(panoSrc(PANO_ID, 4096)).then((t4) => {
-        useSky(prep(t4, true));
+        applySky(prep(t4, true));
       });
     });
     return () => {

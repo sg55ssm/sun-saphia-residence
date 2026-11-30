@@ -6,6 +6,7 @@ import { useStore, type TimeOfDay } from '../store';
 import { findFloor, findUnit, FACING_META, ALL_UNITS } from '../data/project';
 import { TIMES } from '../three/time';
 import { Lightbox } from './Lightbox';
+import { preloadSimulatedGround } from '../three/World';
 
 const ICONS: Record<TimeOfDay, typeof Sun> = { photo: Camera, morning: Sunrise, noon: Sun, sunset: Sunset, night: Moon };
 
@@ -13,7 +14,7 @@ export function TimeControl() {
   const time = useStore((s) => s.time);
   const setTime = useStore((s) => s.setTime);
   return (
-    <div className="time" role="radiogroup" aria-label="Thời điểm trong ngày">
+    <div className="time" role="radiogroup" aria-label="Thời điểm trong ngày" onPointerEnter={preloadSimulatedGround} onFocus={preloadSimulatedGround}>
       {(Object.keys(TIMES) as TimeOfDay[]).map((t) => {
         const Icon = ICONS[t];
         return (
