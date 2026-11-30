@@ -5,6 +5,6 @@ chọn tầng, mặt bằng & layout căn hộ, tầm nhìn từ từng căn, th
 
 - Trang: https://sunsaphia.sg55ssm.com
 - Mã nguồn: `web/` (Vite + React + Three.js). Chạy thử: `npm --prefix web ci && npm --prefix web run dev`
-- Mỗi lần push lên `main`, GitHub Actions tự build và đăng lên GitHub Pages.
+- Đăng lên GitHub Pages: `npm --prefix web run deploy` (build trên máy rồi đẩy `web/dist` lên nhánh `gh-pages`).
 
 Chi tiết cấu trúc và quy ước: xem `CLAUDE.md`.

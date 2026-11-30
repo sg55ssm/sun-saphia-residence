@@ -5,7 +5,8 @@
 
 ## Lệnh
 - `npm --prefix web run dev` — chạy thử ở http://localhost:5173
-- `npm --prefix web run build` — build ra `web/dist` (deploy tĩnh: Cloudflare Pages, Vercel, Netlify…)
+- `npm --prefix web run build` — build ra `web/dist`
+- `npm --prefix web run deploy` — build + đẩy lên nhánh `gh-pages` → https://sunsaphia.sg55ssm.com (GitHub Pages; Actions của tài khoản đang bị chặn do billing nên không dùng workflow)
 - `node scripts/optimize-images.mjs` (trong `web/`) — mặt bằng/layout trong `source/` → WebP ở `web/public/assets`
 - `node scripts/optimize-renders.mjs` (trong `web/`) — phối cảnh trong `4. Phối cảnh/` → WebP 640/1600/2560 px ở `web/public/assets/renders` + manifest `web/src/data/renders.json` (bỏ qua ảnh đã xử lý; xoá file WebP để làm lại)
 - `node scripts/optimize-pano.mjs <file> <id>` (trong `web/`) — ảnh 360° equirectangular → WebP 2K/4K/8K ở `web/public/assets/pano`, rồi khai báo trong `web/src/data/panos.ts` (nhãn theo toạ độ u, v trên ảnh)
